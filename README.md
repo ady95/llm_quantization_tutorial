@@ -1,8 +1,10 @@
 # LLM 양자화 따라하기 — 예제 코드
 
+<img src="cover/book-cover.png" alt="LLM 양자화 따라하기 책 표지" width="300">
+
 위키독스 책 「LLM 양자화 따라하기 (12GB·24GB GPU로 Qwen 기반 나만의 엔지니어링 에이전트 만들기)」의 예제 코드와 평가 데이터입니다.
 
-- 책: https://wikidocs.net/book/21323
+- 책 구매: [YES24](https://www.yes24.com/product/goods/196576039) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013577716) · [위키독스](https://wikidocs.net/book/21323)
 - 기준 버전: Ollama 0.34, OpenCode 1.18, Python 3.10 이상
 - 실습 모델: Qwen 3.8 27B (Ollama 기본 태그 Q4_K_M, Unsloth UD-IQ3_XXS, ISTA-DASLab GSQ-RCO-IQ3_XXS, AtomicChat AD-IQ2_XS)
 
